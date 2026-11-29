@@ -1,0 +1,51 @@
+{
+  "originHash" : "a4fd91d1d5e0a4909f861fdbc0ea3a8f64f3f68982e064f952efcf63b4b185be",
+  "pins" : [
+    {
+      "identity" : "atomos",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-lco/Atomos.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "857fa1b7d1975fe17d52e21c154f92ba5e696be3"
+      }
+    },
+    {
+      "identity" : "primitives",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-lco/Primitives.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "05431e58c105831a155d4a3759309ff1e1e30a88"
+      }
+    },
+    {
+      "identity" : "schema",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-lco/Schema.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "cc3b5e9411676439a849926be1a9c08e26d41597"
+      }
+    },
+    {
+      "identity" : "surface",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-lco/Surface.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "c3723e62c363c84bd520ab11f6c3f004f4433e07"
+      }
+    },
+    {
+      "identity" : "testing",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-tooling/Testing.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "46974bc10780857c246586f5eca4a73dd5c21f4d"
+      }
+    }
+  ],
+  "version" : 3
+}
