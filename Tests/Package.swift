@@ -21,7 +21,7 @@ let package = Package(
             branch: "master"
         ),
         .package(
-            url: "https://github.com/swift-tooling/Testing.git",
+            url: "https://github.com/swift-tooling/TestFlows.git",
             branch: "master"
         ),
         .package(path: ".."),
@@ -32,7 +32,7 @@ let package = Package(
             dependencies: [
                 .product(name: "SwimInterpreter", package: "SwimInterpreter"),
                 .product(name: "Surface", package: "Surface"),
-                .product(name: "Testing", package: "Testing"),
+                .product(name: "TestFlows", package: "TestFlows"),
             ]
         ),
     ],
